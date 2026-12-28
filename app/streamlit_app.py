@@ -45,7 +45,8 @@ con = get_connection()
 
 @st.cache_data
 def q(sql):
-    return con.execute(sql).df()
+    # A cursor per query: Streamlit runs each visitor and rerun in its own thread
+    return con.cursor().execute(sql).df()
 
 
 def where_clause(cities, platforms):
