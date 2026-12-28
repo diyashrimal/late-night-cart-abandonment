@@ -1,5 +1,7 @@
 # Why do late-night carts get abandoned?
 
+**[▶ Open the live dashboard](https://late-night-carts.streamlit.app)**
+
 **An end-to-end product case study:** problem discovery with SQL → root-cause analysis → PRD →
 3-arm A/B test → ship decision → interactive dashboard.
 
