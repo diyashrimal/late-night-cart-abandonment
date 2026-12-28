@@ -1,0 +1,164 @@
+{
+  "design": {
+    "baseline_cart_to_order": 0.3876,
+    "baseline_net_revenue_per_cart": 28.38,
+    "net_revenue_per_cart_sd": 36.87,
+    "mde_absolute": 0.04,
+    "guardrail_margin": -0.05,
+    "alpha_per_comparison": 0.025,
+    "power": 0.8,
+    "design_effect": 1.056,
+    "carts_per_arm_for_primary": 3029,
+    "carts_per_arm_for_guardrail": 13556,
+    "carts_per_arm_required": 13556,
+    "late_night_carts_per_day": 1062,
+    "days_required": 39,
+    "planned_days": 42
+  },
+  "summary": {
+    "users_per_arm": {
+      "control": 7948,
+      "mode_fee_19": 8051,
+      "mode_fee_29": 8001
+    },
+    "carts_per_arm": {
+      "control": 14711,
+      "mode_fee_19": 15103,
+      "mode_fee_29": 14992
+    },
+    "srm_p_value": 0.7177564310551476,
+    "verdicts": {
+      "mode_fee_19": {
+        "checks": {
+          "srm_ok": true,
+          "primary_significant_positive": true,
+          "guardrail_ok: Net revenue per cart (INR)": false
+        },
+        "passes_all": false,
+        "primary_lift": 0.38554697212839417
+      },
+      "mode_fee_29": {
+        "checks": {
+          "srm_ok": true,
+          "primary_significant_positive": true,
+          "guardrail_ok: Net revenue per cart (INR)": true
+        },
+        "passes_all": true,
+        "primary_lift": 0.2970711877945289
+      }
+    },
+    "decision": "SHIP mode_fee_29"
+  },
+  "metrics": [
+    {
+      "arm": "mode_fee_19",
+      "metric": "Cart-to-order rate",
+      "type": "primary",
+      "control": 0.3945347019,
+      "treatment": 0.5466463617,
+      "rel_lift": 0.3855469721,
+      "rel_ci_low": 0.3462638687,
+      "rel_ci_high": 0.4261030538,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_29",
+      "metric": "Cart-to-order rate",
+      "type": "primary",
+      "control": 0.3945347019,
+      "treatment": 0.5117395945,
+      "rel_lift": 0.2970711878,
+      "rel_ci_low": 0.2581091783,
+      "rel_ci_high": 0.3365431134,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_19",
+      "metric": "Cart-to-checkout rate",
+      "type": "secondary",
+      "control": 0.4821562096,
+      "treatment": 0.6721843342,
+      "rel_lift": 0.3941214917,
+      "rel_ci_low": 0.3647498181,
+      "rel_ci_high": 0.428527278,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_29",
+      "metric": "Cart-to-checkout rate",
+      "type": "secondary",
+      "control": 0.4821562096,
+      "treatment": 0.6262673426,
+      "rel_lift": 0.2988888872,
+      "rel_ci_low": 0.2665182641,
+      "rel_ci_high": 0.3315134634,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_19",
+      "metric": "Net revenue per cart (INR)",
+      "type": "guardrail",
+      "control": 28.8801536265,
+      "treatment": 25.6103979342,
+      "rel_lift": -0.1132180851,
+      "rel_ci_low": -0.1414879807,
+      "rel_ci_high": -0.0858094989,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_29",
+      "metric": "Net revenue per cart (INR)",
+      "type": "guardrail",
+      "control": 28.8801536265,
+      "treatment": 29.7968609925,
+      "rel_lift": 0.031741776,
+      "rel_ci_low": 0.0003063381,
+      "rel_ci_high": 0.0661014079,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_19",
+      "metric": "Average order value (INR)",
+      "type": "monitor",
+      "control": 170.577705031,
+      "treatment": 154.7223837209,
+      "rel_lift": -0.0929507248,
+      "rel_ci_low": -0.1145828251,
+      "rel_ci_high": -0.0701135187,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_29",
+      "metric": "Average order value (INR)",
+      "type": "monitor",
+      "control": 170.577705031,
+      "treatment": 162.3700469239,
+      "rel_lift": -0.0481168281,
+      "rel_ci_low": -0.0711834862,
+      "rel_ci_high": -0.0224277182,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_19",
+      "metric": "Items per cart",
+      "type": "monitor",
+      "control": 1.8943647611,
+      "treatment": 1.7994438191,
+      "rel_lift": -0.0501070036,
+      "rel_ci_low": -0.0621165867,
+      "rel_ci_high": -0.0376314491,
+      "significant": true
+    },
+    {
+      "arm": "mode_fee_29",
+      "metric": "Items per cart",
+      "type": "monitor",
+      "control": 1.8943647611,
+      "treatment": 1.8102321238,
+      "rel_lift": -0.0444120578,
+      "rel_ci_low": -0.0571326643,
+      "rel_ci_high": -0.0317614284,
+      "significant": true
+    }
+  ]
+}

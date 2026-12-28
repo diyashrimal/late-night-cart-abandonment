@@ -1,0 +1,7 @@
+stock_status,fee_bucket,carts,cart_to_checkout,cart_to_order,avg_cart_value
+All items in stock,1. Fees < 15% of cart,2393,0.771,0.6314,296.0
+All items in stock,2. Fees 15-30% of cart,394,0.6472,0.5482,191.0
+All items in stock,3. Fees > 30% of cart,6479,0.455,0.3712,96.0
+Has out-of-stock item,1. Fees < 15% of cart,1866,0.4898,0.403,312.0
+Has out-of-stock item,2. Fees 15-30% of cart,232,0.3707,0.3147,191.0
+Has out-of-stock item,3. Fees > 30% of cart,2231,0.2174,0.1766,107.0

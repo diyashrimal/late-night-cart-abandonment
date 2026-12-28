@@ -1,0 +1,4 @@
+outcome,users,returned_within_30d
+1. Ordered,1527,0.8906
+2. Abandoned - all items in stock,1480,0.8493
+3. Abandoned - item out of stock,931,0.6885

@@ -1,0 +1,6 @@
+check_name,problem_rows
+orders without a cart,0
+sessions with events out of order,0
+duplicate order sessions,0
+sessions before user signup,0
+negative GMV orders,0

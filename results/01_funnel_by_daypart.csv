@@ -1,0 +1,15 @@
+daypart,stage,stage_order,sessions,pct_of_sessions,step_conversion
+Late night (11PM-3AM),app_open,1,25755,1.0,
+Late night (11PM-3AM),search,2,21914,0.8509,0.8509
+Late night (11PM-3AM),add_to_cart,3,13595,0.5279,0.6204
+Late night (11PM-3AM),view_cart,4,12437,0.4829,0.9148
+Late night (11PM-3AM),checkout_start,5,6533,0.2537,0.5253
+Late night (11PM-3AM),payment_attempt,6,6272,0.2435,0.96
+Late night (11PM-3AM),order_placed,7,5351,0.2078,0.8532
+Rest of day,app_open,1,132062,1.0,
+Rest of day,search,2,112388,0.851,0.851
+Rest of day,add_to_cart,3,57077,0.4322,0.5079
+Rest of day,view_cart,4,52467,0.3973,0.9192
+Rest of day,checkout_start,5,41773,0.3163,0.7962
+Rest of day,payment_attempt,6,40073,0.3034,0.9593
+Rest of day,order_placed,7,37012,0.2803,0.9236
